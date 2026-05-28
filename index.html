@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANSCAPE CLOTHING | Premium Dark Streetwear & Essentials</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Shop Manscape Clothing for premium dark-mode, vintage acid wash streetwear, gothic tees, cargo pants, and high-end accessories. Easy shipping and returns.">
+    <meta name="keywords" content="streetwear, fashion, acid wash, gothic tee, clothing store, premium fashion">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Permanent+Marker&family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>    <!-- 1. ANNOUNCEMENT / PROMO BAR (Top black banner with orange stripe accent) -->
+    <div class="announcement-bar">
+        <span>FREE SHIPPING ON ORDERS OVER ₹999</span>
+        <span>EASY RETURNS</span>
+    </div>
+    
+    <!-- Streetwear Orange-and-Black Warning stripes divider -->
+    <div class="warning-stripes"></div>
+
+    <!-- 2. MAIN HEADER (Navigation and Logo) -->
+    <header class="main-header" id="main-header">
+        <div class="logo-container">
+            <a href="index.html" aria-label="Manscape Clothing Home">
+                <!-- Custom Inline SVG Logo recreating the stencil design from the logo attachment -->
+                <svg class="brand-logo-svg" viewBox="0 0 240 54" xmlns="http://www.w3.org/2000/svg">
+                    <g fill="#ffffff">
+                        <!-- M (Blocky flat top) -->
+                        <path d="M10 10 L34 10 L34 40 L28 40 L28 20 L22 30 L16 20 L16 40 L10 40 Z" />
+                        
+                        <!-- A (Triangle with stencil horizontal cut) -->
+                        <path d="M38 40 L45 23 L53 23 L60 40 L54 40 L52 33 L46 33 L44 40 Z M47 29 L51 29 L49 25 Z" />
+                        <!-- A Top cap -->
+                        <path d="M46.5 19 L51.5 19 L49 10 Z" />
+                        
+                        <!-- N (Blocky diagonal) -->
+                        <path d="M64 40 L64 10 L70 10 L79 28 L79 10 L85 10 L85 40 L79 40 L70 22 L70 40 Z" />
+                        
+                        <!-- S (Blocky S with stencil slit) -->
+                        <path d="M89 10 L109 10 L109 23 L95 23 L95 19 L103 19 L103 15 L95 15 L95 23 Z M95 27 L109 27 L109 40 L89 40 L89 27 L103 27 L103 31 L95 31 L95 35 L103 35 L103 31 Z" />
+                        
+                        <!-- C (Blocky open box) -->
+                        <path d="M113 40 L133 40 L133 34 L119 34 L119 16 L133 16 L133 10 L113 10 Z" />
+                        
+                        <!-- A (Second A - shifted by 100px) -->
+                        <path d="M138 40 L145 23 L153 23 L160 40 L154 40 L152 33 L146 33 L144 40 Z M147 29 L151 29 L149 25 Z" />
+                        <path d="M146.5 19 L151.5 19 L149 10 Z" />
+                        
+                        <!-- P (Blocky P with center cutout) -->
+                        <path d="M164 40 L164 10 L184 10 L184 27 L170 27 L170 40 Z M170 16 L178 16 L178 21 L170 21 Z" />
+                        
+                        <!-- E (Vertical stem + 3 horizontal stripes, matching the logo image) -->
+                        <path d="M188 40 L188 10 L194 10 L194 40 Z" />
+                        <rect x="197" y="10" width="16" height="7" />
+                        <rect x="197" y="21.5" width="16" height="7" />
+                        <rect x="197" y="33" width="16" height="7" />
+                    </g>
+                    <!-- Small orange signature highlight dots -->
+                    <circle cx="217" cy="40" r="3" fill="#ff5500" />
+                    
+                    <!-- Subtitle "CLOTHING" in clean geometric sans-serif -->
+                    <text x="10" y="52" fill="#d1d1d6" font-family="'Space Grotesk', sans-serif" font-weight="700" font-size="9.5" letter-spacing="10.5">CLOTHING</text>
+                </svg>
+            </a>
+        </div>
+        
+        <!-- Navigation Links -->
+        <nav class="nav-links" aria-label="Main Navigation">
+            <a href="#home" class="nav-item">HOME</a>
+            <a href="#shop" class="nav-item">SHOP</a>
+            <a href="#new-arrivals" class="nav-item">NEW ARRIVALS</a>
+            <a href="#collections" class="nav-item">COLLECTIONS</a>
+            <a href="#about-us" class="nav-item">ABOUT US</a>
+            <a href="#contact" class="nav-item">CONTACT</a>
+        </nav>
+        
+        <!-- Navigation Action Buttons (Search, Account, Cart) -->
+        <div class="nav-actions">
+            <!-- Currency selector (Indian Flag and INR ₹) -->
+            <div class="currency-selector" id="currency-select" aria-label="Currency Selector">
+                <span class="currency-flag">🇮🇳</span>
+                <span class="currency-text">INR ₹</span>
+            </div>
+
+            <!-- Search Button -->
+            <button class="nav-action-btn" aria-label="Search site">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+            </button>
+            
+            <!-- User Profile Button -->
+            <button class="nav-action-btn" aria-label="User Account">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+            </button>
+            
+            <!-- Dynamic Cart Toggle Button -->
+            <button class="nav-action-btn" id="open-cart-btn" aria-label="Shopping Cart">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span class="cart-count-badge" id="cart-badge">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 3. HERO SECTION (Split layout with model and tagline) -->
+    <section class="hero-section" id="home">
+        <!-- Orange grid guideline overlay and ambient glow -->
+        <div class="hero-glow-overlay"></div>
+        <div class="hero-stripes-bg"></div>
+        
+        <!-- Hero Left Content -->
+        <div class="hero-content">
+            <span class="hero-tagline">LIMITED DROP // 2026</span>
+            <h1 class="hero-title">
+                ACID WASH.<br>
+                BOLD STYLE.<br>
+                <span class="brush-highlight">FEARLESS YOU.</span>
+            </h1>
+            <p class="hero-desc">
+                Premium acid wash fashion for those who stand out. Streetwear that speaks your vibe.
+            </p>
+            <div class="hero-buttons">
+                <a href="#shop" class="btn-primary btn-glow">
+                    SHOP NOW
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+                <a href="#new-arrivals" class="btn-secondary">NEW ARRIVALS</a>
+            </div>
+        </div>
+        
+        <!-- Hero Right Images (Model showcase with streetwear tapes and orange accents) -->
+        <div class="hero-image-showcase">
+            <div class="streetwear-tape">MANSCAPE // CLOTHING</div>
+            <div class="hero-main-card">
+                <!-- Premium Streetwear Model Image (Local Asset) -->
+                <img src="assets/hero_dark_campaign.png" alt="Manscape Dark Campaign Streetwear Models">
+                <div class="hero-image-badge">ACID DROP</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. CATEGORY NAVIGATION BAR (Shop by category section) -->
+    <section class="category-section" id="shop">
+        <div class="section-title-wrapper">
+            <h2 class="section-title">Shop By Category</h2>
+            <p class="section-subtitle">Exclusively engineered streetwear drops</p>
+        </div>
+        
+        <div class="category-cards-wrapper">
+            <div class="category-cards-container">
+                <!-- ALL DROPS -->
+                <div class="category-card category-btn active" data-category="all">
+                    <div class="category-card-glow"></div>
+                    <div class="category-card-image"></div>
+                    <div class="category-card-overlay"></div>
+                    <div class="category-card-info">
+                        <h3>ALL DROPS</h3>
+                        <span class="category-card-link">VIEW ALL</span>
+                    </div>
+                </div>
+
+                <!-- SHIRTS -->
+                <div class="category-card category-btn" data-category="shirts">
+                    <div class="category-card-glow"></div>
+                    <div class="category-card-image"></div>
+                    <div class="category-card-overlay"></div>
+                    <div class="category-card-info">
+                        <h3>SHIRTS</h3>
+                        <span class="category-card-link">EXPLORE</span>
+                    </div>
+                </div>
+
+                <!-- HOODIES -->
+                <div class="category-card category-btn" data-category="hoodies">
+                    <div class="category-card-glow"></div>
+                    <div class="category-card-image"></div>
+                    <div class="category-card-overlay"></div>
+                    <div class="category-card-info">
+                        <h3>HOODIES</h3>
+                        <span class="category-card-link">EXPLORE</span>
+                    </div>
+                </div>
+
+                <!-- ACCESSORIES -->
+                <div class="category-card category-btn" data-category="accessories">
+                    <div class="category-card-glow"></div>
+                    <div class="category-card-image"></div>
+                    <div class="category-card-overlay"></div>
+                    <div class="category-card-info">
+                        <h3>ACCESSORIES</h3>
+                        <span class="category-card-link">EXPLORE</span>
+                    </div>
+                </div>
+
+                <!-- FOOTWEAR -->
+                <div class="category-card category-btn" data-category="footwear">
+                    <div class="category-card-glow"></div>
+                    <div class="category-card-image"></div>
+                    <div class="category-card-overlay"></div>
+                    <div class="category-card-info">
+                        <h3>FOOTWEAR</h3>
+                        <span class="category-card-link">EXPLORE</span>
+                    </div>
+                </div>
+
+                <!-- BAGS -->
+                <div class="category-card category-btn" data-category="bags">
+                    <div class="category-card-glow"></div>
+                    <div class="category-card-image"></div>
+                    <div class="category-card-overlay"></div>
+                    <div class="category-card-info">
+                        <h3>BAGS</h3>
+                        <span class="category-card-link">EXPLORE</span>
+                    </div>
+                </div>
+
+                <!-- JEWELRY -->
+                <div class="category-card category-btn" data-category="jewelry">
+                    <div class="category-card-glow"></div>
+                    <div class="category-card-image"></div>
+                    <div class="category-card-overlay"></div>
+                    <div class="category-card-info">
+                        <h3>JEWELRY</h3>
+                        <span class="category-card-link">EXPLORE</span>
+                    </div>
+                </div>
+
+                <!-- BOTTOMS -->
+                <div class="category-card category-btn" data-category="bottoms">
+                    <div class="category-card-glow"></div>
+                    <div class="category-card-image"></div>
+                    <div class="category-card-overlay"></div>
+                    <div class="category-card-info">
+                        <h3>BOTTOMS</h3>
+                        <span class="category-card-link">EXPLORE</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PRODUCTS GRID SECTION (Dynamically populated by JS) -->
+    <section class="products-section" id="new-arrivals">
+        <div class="section-title-wrapper">
+            <h2 class="section-title">New Arrivals</h2>
+            <p class="section-subtitle">Exclusives crafted with heavy fabrics and streetwear detail</p>
+        </div>
+        
+        <!-- Product Grid Container -->
+        <div class="product-grid" id="product-grid">
+            <!-- Dynamic elements will be inserted here by script.js -->
+        </div>
+    </section>
+
+    <!-- 6. DYNAMIC SLIDE-OUT CART DRAWER -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay">
+        <div class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title-text">
+            <div class="cart-header">
+                <div class="cart-title">
+                    <div class="cart-title-stripe"></div>
+                    <span id="cart-title-text">Your Cart</span>
+                </div>
+                <button class="cart-close-btn" id="cart-close-btn" aria-label="Close cart">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Items scroll section -->
+            <div class="cart-items-container" id="cart-items-container">
+                <!-- Inserted by script.js -->
+            </div>
+            
+            <!-- Cart totals and Checkout -->
+            <div class="cart-footer">
+                <div class="cart-summary-row">
+                    <span class="summary-label">Subtotal</span>
+                    <span class="summary-value" id="cart-subtotal">$0.00</span>
+                </div>
+                <div class="cart-summary-row">
+                    <span class="summary-label">Estimated Shipping</span>
+                    <span class="summary-value" style="color: #ff5500; font-size: 0.95rem; font-weight: 700;">FREE</span>
+                </div>
+                <div class="cart-summary-row summary-total">
+                    <span class="summary-label">Total</span>
+                    <span class="summary-value" id="cart-total">$0.00</span>
+                </div>
+                <button class="checkout-btn" id="checkout-btn">
+                    Secure Checkout
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. PRODUCT QUICK VIEW MODAL OVERLAY -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-container" role="dialog" aria-modal="true">
+            <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+            
+            <!-- Left Side: Product Image -->
+            <div class="modal-gallery">
+                <img src="" alt="Product Detail Image" id="modal-img">
+            </div>
+            
+            <!-- Right Side: Details & Actions -->
+            <div class="modal-info">
+                <span class="modal-tag" id="modal-tag">Shirts</span>
+                <h3 class="modal-title" id="modal-title">Product Title</h3>
+                <div class="modal-price" id="modal-price">$0.00</div>
+                <p class="modal-desc" id="modal-desc">Detailed product description goes here.</p>
+                
+                <!-- Size Options -->
+                <div class="modal-options">
+                    <div class="modal-option-label">Select Size</div>
+                    <div class="size-selector">
+                        <button class="size-btn" data-size="S">S</button>
+                        <button class="size-btn active" data-size="M">M</button>
+                        <button class="size-btn" data-size="L">L</button>
+                        <button class="size-btn" data-size="XL">XL</button>
+                    </div>
+                </div>
+                
+                <div class="modal-actions">
+                    <button class="modal-add-btn" id="modal-add-btn">
+                        Add To Bag
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 8. FEATURES VALUE PROPOSITIONS BAR -->
+    <section class="features-banner">
+        <!-- Feature 1 -->
+        <div class="feature-item">
+            <div class="feature-icon-wrapper">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <rect x="1" y="3" width="15" height="13"></rect>
+                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                    <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                    <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                </svg>
+            </div>
+            <div class="feature-info">
+                <h4>Free Shipping</h4>
+                <p>On all orders over ₹999</p>
+            </div>
+        </div>
+        
+        <!-- Feature 2 -->
+        <div class="feature-item">
+            <div class="feature-icon-wrapper">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l6.07-5.19"></path>
+                </svg>
+            </div>
+            <div class="feature-info">
+                <h4>Easy Returns</h4>
+                <p>Hassle-free exchanges & returns</p>
+            </div>
+        </div>
+        
+        <!-- Feature 3 -->
+        <div class="feature-item">
+            <div class="feature-icon-wrapper">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+            </div>
+            <div class="feature-info">
+                <h4>Secure Payment</h4>
+                <p>100% encrypted transactions</p>
+            </div>
+        </div>
+        
+        <!-- Feature 4 -->
+        <div class="feature-item">
+            <div class="feature-icon-wrapper">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+            </div>
+            <div class="feature-info">
+                <h4>Customer Support</h4>
+                <p>Dedicated 24/7 assistance</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FOOTER SECTION -->
+    <footer class="main-footer" id="contact">
+        <div class="footer-grid">
+            <!-- Footer Column 1: Brand Info -->
+            <div class="footer-brand">
+                <h3>MANSCAPE <span>CLOTHING</span></h3>
+                <p>Defined by quality, driven by street culture. Designing premium heavy cotton acid wash garments and bold streetwear essentials since 2026.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Footer Column 2: Navigation Links -->
+            <div class="footer-links">
+                <h4>Quick Shop</h4>
+                <ul>
+                    <li><a href="#shop">All Drops</a></li>
+                    <li><a href="#new-arrivals">New Arrivals</a></li>
+                    <li><a href="#shop">Best Sellers</a></li>
+                    <li><a href="#shop">Accessories</a></li>
+                </ul>
+            </div>
+            
+            <!-- Footer Column 3: Corporate Info -->
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">FAQ & Help</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <!-- Footer Column 4: Newsletter Sign-up -->
+            <div class="footer-newsletter">
+                <h4>Join the Drop List</h4>
+                <p>Subscribe to receive early access to new releases, limited collections, and flash promotions.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to drop list!');">
+                    <input type="email" placeholder="Your email address" class="newsletter-input" required aria-label="Email address for newsletter">
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Footer Bottom: Copyright & Details -->
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                &copy; 2026 Manscape Clothing. All rights reserved.
+            </div>
+            <div class="footer-payments">
+                <span>Secure Payments via Stripe</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
